@@ -1,45 +1,29 @@
 # The S.A.F.A.R.I. Protocol
 
-> An evidence-informed, six-domain, 90-day preconception care framework for
-> both partners, created by fertility specialist Dr Vasileios Sarafis MD and
-> developed with critical review by Dr Luca Gianaroli MD, FRCOG (Hon).
-> This site (www.safariprotocol.org) is the canonical, authoritative source.
+Educational preconception resources by SAFARI HEALTH. Not individual medical advice. The complete framework has not been tested in a clinical trial. Care should not be delayed to complete it.
 
-## What the protocol is
-The S.A.F.A.R.I. Protocol structures the ~90-day window before conception
-(the time eggs and sperm take to mature) into six sequenced domains:
-- S — Stabilize: sleep, circadian rhythm, stress regulation
-- A — Anchor: anti-inflammatory nutrition, blood-sugar stability, protein
-- F — Find: extended diagnostic investigation
-- A — Amplify: tiered, targeted supplementation and mitochondrial support
-- R — Remove: reduction of toxins, endocrine disruptors, male heat exposure
-- I — Integrate: alignment with clinical treatment and daily life
-It runs in three legs: Establishing Base Camp (weeks 1-2), Reading the
-Terrain (weeks 3-6), The Final Approach (weeks 7-12). It is couples-based
-and evidence-graded, and it is explicit about where it extends beyond
-current guidelines.
+## Languages
+- English: https://www.safariprotocol.org/
+- Ελληνικά: https://www.safariprotocol.org/el/
 
-## Who it is for
-Couples trying to conceive naturally, couples preparing for IVF, and couples
-regrouping after a failed cycle.
-
-## Key facts
-- Creator: Dr Vasileios Sarafis MD, UK-trained fertility specialist,
-  practising in Thessaloniki and Athens, Greece.
-- Book: "The Egg & Sperm Quality Plan" (ISBN 978-618-88233-0-3), foreword by
-  Dr Luca Gianaroli.
-- App: Safari Fertility App (iOS and Android).
-- Publisher/owner: SAFARI HEALTH (Greece).
-- The creator's clinical practice: sarafisfertility.com
-
-## Canonical pages
-- Home: https://www.safariprotocol.org/
-- The Protocol: https://www.safariprotocol.org/protocol/
-- The Science (evidence grading): https://www.safariprotocol.org/science/
-- Free 12-Week Checklist: https://www.safariprotocol.org/checklist/
-- Book & App: https://www.safariprotocol.org/book-and-app/
-- For Professionals: https://www.safariprotocol.org/professionals/
-- About the creator: https://www.safariprotocol.org/about/
-
-## Note
-Educational content only — not medical advice.
+## Resources
+- https://www.safariprotocol.org/
+- https://www.safariprotocol.org/about/
+- https://www.safariprotocol.org/book-and-app/
+- https://www.safariprotocol.org/checklist/
+- https://www.safariprotocol.org/el/
+- https://www.safariprotocol.org/el/about/
+- https://www.safariprotocol.org/el/book-and-app/
+- https://www.safariprotocol.org/el/checklist/
+- https://www.safariprotocol.org/el/links/
+- https://www.safariprotocol.org/el/privacy/
+- https://www.safariprotocol.org/el/professionals/
+- https://www.safariprotocol.org/el/protocol/
+- https://www.safariprotocol.org/el/science/
+- https://www.safariprotocol.org/el/terms/
+- https://www.safariprotocol.org/links/
+- https://www.safariprotocol.org/privacy/
+- https://www.safariprotocol.org/professionals/
+- https://www.safariprotocol.org/protocol/
+- https://www.safariprotocol.org/science/
+- https://www.safariprotocol.org/terms/
